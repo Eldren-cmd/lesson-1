@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple HTML form to collect student information including name, age, and grade."
+    />
+    <title>Students Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Registration Form</h1>
+    <form action="https://httpbin.org/get" formmethod="get">
+      <select name="Title" id="Title" required>
+        <option value="">Title</option>
+        <option value="mr">MR.</option>
+        <option value="female">MRS.</option>
+        <option value="miss">MISS</option>
+        <option value="chief">CHIEF</option>
+        <option value="mazi">MAZI</option>
+        <option value="king">KING</option>
+      </select>
+
+      <label for="Firstname">First name:</label>
+      <input type="text" placeholder="gabriel" name="na" required />
+
+      <label for="lastname">Last name:</label>
+      <input type="text" placeholder="ade" name="na" required />
+
+      <label for="email">Email Address:</label>
+      <input type="email" placeholder="@gmail.com" name="em" required />
+
+      <label for="password">Password:</label>
+      <input type="password" required />
+
+      <label for="Age">Age:</label>
+      <input type="number" placeholder="10" name="num" required />
+
+      <label for="tel">Telephone:</label>
+      <input
+        type="tel"
+        placeholder="555-555-5555"
+        name="phone"
+        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+        required
+      />
+
+      <label for="enrollmentdate">Enrollment Date:</label>
+      <input type="date" required />
+
+      <label for="color">Select House:</label>
+      <input type="color" placeholder="white" name="color" required />
+
+      <label for="gender">Gender:</label>
+      <select name="gender" id="gender" required>
+        <option value=""></option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="nonbinary">Non-Binary</option>
+      </select>
+
+      <label for="courseofstudy">Course Of Study:</label>
+      <select name="courseofstudy" id="courseofstudy" required>
+        <option value="">Choose a Course</option>
+        <option value="mathematics">Mathematics</option>
+        <option value="english">English</option>
+        <option value="chemistry">Chemistry</option>
+        <option value="yoruba">Yoruba</option>
+        <option value="government">Government</option>
+        <option value="physics">Physics</option>
+      </select>
+      <fieldset>
+        <legend>Choose a Uniform Size</legend>
+        Small<input type="radio" name="size" required /> Meduim<input
+          type="radio"
+          name="size"
+          required
+        />
+        Large<input type="radio" name="size" required />
+      </fieldset>
+
+      <label for="athleticism">Athleticism:</label>
+      1 2 3 4 5 6 7 8 9 10<input
+        type="range"
+        name="athleticism"
+        min="0"
+        max="10"
+        required
+      />
+      <fieldset>
+        <legend>Choose your favorite(s) Sports</legend>
+        Football<input type="checkbox" name="sports" /> Basketball<input
+          type="checkbox"
+          name="sports"
+        />
+        Swimming<input type="checkbox" name="sports" /> Volleyball<input
+          type="checkbox"
+          name="sports"
+        />
+        Others<input type="checkbox" name="sports" required />
+      </fieldset>
+
+      <label for="socialmedia">Social Media:</label>
+      <input type="url" placeholder="https://www.x.com" required />
+
+      <label for="time">Time of Arrival:</label>
+      <input type="time" name="time" required />
+      <button>Submit</button>
+      <button
+        type="submit
+      "
+        formaction="htttps://httpbin.org.post"
+        formmethod="post"
+      ></button>
+      <button type="reset">Reset</button>
+    </form>
+    <hr />
+
+    <table border="1px" cellspacing="0" cellpadding="10">
+      <caption>
+        <strong> STUDENT INFORMATION TABLE</strong>
+      </caption>
+
+      <tr align="center">
+        <th>S/N</th>
+        <th>Title</th>
+        <th>Name</th>
+        <th>Date of Enrollment</th>
+        <th>Age</th>
+        <th>Email</th>
+        <th>Telephone</th>
+        <th>Gender</th>
+        <th>Course Of Study</th>
+        <th>School House</th>
+        <th>Uniform Size</th>
+      </tr>
+
+      <tr align="center">
+        <td>1</td>
+        <td>Mr.</td>
+        <td>Victor Best</td>
+        <td>23/07/2025</td>
+        <td>17</td>
+        <td>victorbest@gmail.com</td>
+        <td>+2348014520147</td>
+        <td>Non-Binary</td>
+        <td>Mathematics</td>
+        <td>Blue</td>
+        <td>Medium</td>
+      </tr>
+      <tr align="center">
+        <td>2</td>
+        <td>Miss</td>
+        <td>MIchelle Average</td>
+        <td>23/07/2025</td>
+        <td>18</td>
+        <td>michelleavearge@yahoo.com</td>
+        <td>+2348102145789</td>
+        <td>Female</td>
+        <td>Chemistry</td>
+        <td>Yellow</td>
+        <td>Large</td>
+      </tr>
+      <tr align="center">
+        <td>3</td>
+        <td>Miss</td>
+        <td>Abigail Great</td>
+        <td>23/07/2025</td>
+        <td>16</td>
+        <td>abigailgreat@gmail.com</td>
+        <td>+2347025147895</td>
+        <td>Non-Binary</td>
+        <td>English</td>
+        <td>Red</td>
+        <td>Small</td>
+      </tr>
+
+      <tr align="center">
+        <td>4</td>
+        <td>Chief</td>
+        <td>John Worst</td>
+        <td>23/07/2025</td>
+        <td>19</td>
+        <td>johnworst@yahoo.com</td>
+        <td>+2348012457981</td>
+        <td>Male</td>
+        <td>Physics</td>
+        <td>Green</td>
+        <td>large</td>
+      </tr>
+    </table>
+  </body>
+</html>
